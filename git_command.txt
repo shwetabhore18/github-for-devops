@@ -9,4 +9,8 @@ git config --global user.name "Shweta"
 rm testing.py
 git restore testing.py
 
-  
+git remote set-url origin https://@github.com/shwetabhore18/github-for-devops.git
+git remote -v
+git push origin master
+
+git log --online
